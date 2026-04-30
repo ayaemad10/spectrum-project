@@ -1,0 +1,89 @@
+/* dashboard/assets/responsive.css - Responsive adjustments */
+
+@media (max-width: 768px) {
+  .main .block-container { padding: 16px !important; }
+  .kpi-card .kpi-value { font-size: 22px; }
+  .page-title { font-size: 20px; }
+  .login-form-card { padding: 20px; }
+}
+
+/* Fix Streamlit column gaps */
+[data-testid="column"] { padding: 0 6px !important; }
+
+/* Tab styling */
+.stTabs [data-baseweb="tab-list"] {
+  background: var(--bg-secondary) !important;
+  border-radius: var(--radius-md) var(--radius-md) 0 0 !important;
+  border-bottom: 1px solid var(--border) !important;
+  gap: 0 !important;
+}
+.stTabs [data-baseweb="tab"] {
+  color: var(--text-secondary) !important;
+  font-size: 13px !important;
+  padding: 12px 20px !important;
+}
+.stTabs [aria-selected="true"] {
+  color: var(--accent) !important;
+  border-bottom: 2px solid var(--accent) !important;
+}
+.stTabs [data-baseweb="tab-panel"] {
+  background: var(--bg-card) !important;
+  border: 1px solid var(--border) !important;
+  border-top: none !important;
+  padding: 20px !important;
+  border-radius: 0 0 var(--radius-md) var(--radius-md) !important;
+}
+
+/* Expander styling */
+.streamlit-expanderHeader {
+  background: var(--bg-elevated) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius-sm) !important;
+  color: var(--text-primary) !important;
+}
+.streamlit-expanderContent {
+  background: var(--bg-card) !important;
+  border: 1px solid var(--border) !important;
+  border-top: none !important;
+}
+
+/* Toggle/checkbox */
+.stCheckbox span { color: var(--text-secondary) !important; }
+.stToggle span   { color: var(--text-secondary) !important; }
+
+/* Alert/info boxes */
+.stAlert { border-radius: var(--radius-md) !important; }
+[data-baseweb="notification"] {
+  background: var(--bg-elevated) !important;
+  border-color: var(--border) !important;
+}
+
+/* Chat message styling */
+[data-testid="stChatMessage"] {
+  background: var(--bg-card) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius-md) !important;
+  margin-bottom: 8px !important;
+}
+
+/* Download button */
+.stDownloadButton > button {
+  background: var(--bg-elevated) !important;
+  border: 1px solid var(--border) !important;
+  color: var(--text-secondary) !important;
+  border-radius: var(--radius-sm) !important;
+  font-size: 13px !important;
+}
+.stDownloadButton > button:hover {
+  border-color: var(--accent) !important;
+  color: var(--accent) !important;
+}
+
+/* Radio buttons */
+.stRadio [data-baseweb="radio"] span { color: var(--text-secondary) !important; }
+
+/* Spinner */
+.stSpinner > div { border-top-color: var(--accent) !important; }
+
+/* Progress bar */
+.stProgress > div > div { background: var(--accent) !important; }

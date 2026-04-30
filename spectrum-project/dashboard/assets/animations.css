@@ -1,0 +1,35 @@
+/* dashboard/assets/animations.css - Keyframes and transitions */
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+@keyframes pulse-border {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(46,213,115,0.4); }
+  50% { box-shadow: 0 0 0 4px rgba(46,213,115,0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-12px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(108,99,255,0.2); }
+  50%       { box-shadow: 0 0 40px rgba(108,99,255,0.5); }
+}
+
+/* Apply animations */
+.kpi-card       { animation: fadeIn 0.3s ease; }
+.chart-card     { animation: fadeIn 0.4s ease; }
+.detection-banner { animation: slideIn 0.3s ease; }
+.login-form-card { animation: glow 3s infinite; }
+
+/* Smooth page transition */
+.main .block-container { animation: fadeIn 0.2s ease; }

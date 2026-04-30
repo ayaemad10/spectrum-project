@@ -1,0 +1,52 @@
+/* dashboard/assets/style.css - Core layout and base styles */
+
+/* ── CSS Variables ───────────────────────────────────────────────── */
+:root {
+  --bg-primary:    #0a0e1a;
+  --bg-secondary:  #111827;
+  --bg-card:       #111827;
+  --bg-elevated:   #1a2235;
+  --bg-hover:      #1e2d45;
+
+  --border:        #1e2535;
+  --border-light:  #2a3550;
+
+  --text-primary:  #f1f5f9;
+  --text-secondary:#94a3b8;
+  --text-muted:    #475569;
+
+  --accent:        #6c63ff;
+  --accent-glow:   rgba(108,99,255,0.15);
+  --success:       #2ed573;
+  --danger:        #ff4757;
+  --warning:       #ffa502;
+  --info:          #00d4ff;
+
+  --radius-sm:     6px;
+  --radius-md:     12px;
+  --radius-lg:     16px;
+  --radius-xl:     24px;
+
+  --shadow-sm:     0 1px 3px rgba(0,0,0,0.3);
+  --shadow-md:     0 4px 20px rgba(0,0,0,0.4);
+  --shadow-lg:     0 8px 40px rgba(0,0,0,0.5);
+  --shadow-glow:   0 0 30px rgba(108,99,255,0.2);
+}
+
+/* ── Reset & Base ────────────────────────────────────────────────── */
+* { box-sizing: border-box; }
+
+.stApp {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+/* Hide Streamlit branding */
+#MainMenu, footer, header { display: none !important; }
+.stDeployButton { display: none !important; }
+
+/* ── Scrollbar ───────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-secondary); }
+::-webkit-scrollbar-thumb { background: var(--border-light); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--accent); }

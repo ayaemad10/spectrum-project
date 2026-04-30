@@ -1,0 +1,154 @@
+/* dashboard/assets/theme.css - Dark SaaS theme variables and body */
+
+/* ── Sidebar ─────────────────────────────────────────────────────── */
+section[data-testid="stSidebar"] {
+  background: #0d1117 !important;
+  border-right: 1px solid var(--border);
+}
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 16px 16px;
+}
+.sidebar-logo {
+  font-size: 28px;
+  filter: drop-shadow(0 0 8px rgba(108,99,255,0.6));
+}
+.sidebar-brand-text {
+  display: flex;
+  flex-direction: column;
+}
+.sidebar-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: 0.5px;
+}
+.sidebar-version {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.sidebar-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 8px 16px;
+}
+
+.sidebar-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+}
+.sidebar-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), #00d4ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+  color: white;
+  flex-shrink: 0;
+}
+.sidebar-user-info {
+  display: flex;
+  flex-direction: column;
+}
+.sidebar-username {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.sidebar-role {
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.sidebar-nav-label {
+  padding: 8px 16px 4px;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+/* Nav buttons */
+section[data-testid="stSidebar"] .stButton > button {
+  background: transparent !important;
+  border: none !important;
+  color: var(--text-secondary) !important;
+  text-align: left !important;
+  padding: 10px 16px !important;
+  border-radius: var(--radius-sm) !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  transition: all 0.15s ease !important;
+  margin: 1px 0 !important;
+}
+section[data-testid="stSidebar"] .stButton > button:hover {
+  background: var(--bg-elevated) !important;
+  color: var(--text-primary) !important;
+  transform: translateX(2px);
+}
+
+.sidebar-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+}
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.status-online { background: var(--success); box-shadow: 0 0 6px var(--success); animation: pulse 2s infinite; }
+.status-text { font-size: 12px; color: var(--text-secondary); }
+
+/* ── Main content area ───────────────────────────────────────────── */
+.main .block-container {
+  padding: 24px 32px !important;
+  max-width: 100% !important;
+}
+
+/* ── Global button styles ────────────────────────────────────────── */
+.stButton > button[kind="primary"] {
+  background: linear-gradient(135deg, var(--accent), #8b5cf6) !important;
+  border: none !important;
+  color: white !important;
+  font-weight: 600 !important;
+  border-radius: var(--radius-sm) !important;
+  padding: 10px 20px !important;
+  transition: all 0.2s ease !important;
+  box-shadow: 0 4px 15px rgba(108,99,255,0.3) !important;
+}
+.stButton > button[kind="primary"]:hover {
+  transform: translateY(-1px) !important;
+  box-shadow: 0 6px 20px rgba(108,99,255,0.5) !important;
+}
+
+/* ── Input fields ────────────────────────────────────────────────── */
+.stTextInput > div > div > input,
+.stNumberInput > div > div > input,
+.stSelectbox > div > div {
+  background: var(--bg-elevated) !important;
+  border-color: var(--border) !important;
+  color: var(--text-primary) !important;
+  border-radius: var(--radius-sm) !important;
+}
+.stTextInput > div > div > input:focus {
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 2px var(--accent-glow) !important;
+}
+.stTextInput > label, .stSelectbox > label,
+.stSlider > label, .stNumberInput > label {
+  color: var(--text-secondary) !important;
+  font-size: 13px !important;
+}
